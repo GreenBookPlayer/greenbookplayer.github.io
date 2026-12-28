@@ -46,7 +46,7 @@ footer{padding:27px 0;gap:14px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
 footer a{margin-right:14px}
 @media(max-width:800px){header{flex-direction:column;gap:15px}nav{width:100%;justify-content:center;flex-wrap:wrap;gap:6px 21px;font-size:15px}.hero,.body{grid-template-columns:1fr;gap:28px}.hero p{margin:18px 0 22px}.hero h1{font-size:clamp(52px,11vw,74px)}.hero br{display:none}.body{padding:36px 0;gap:18px}.command{flex-wrap:wrap}.button{font-size:17px}figcaption{text-align:left}}
 @media(min-width:640px) and (max-width:800px){
-.hero{grid-template-columns:44% 52%;gap:4%}.hero h1{font-size:7vw}.hero br{display:block}.hero p{font-size:17px}.button{font-size:15px;padding:12px 15px;gap:8px}figure img{aspect-ratio:1.12;object-fit:cover}figcaption{font-size:12px;text-align:right}
+.hero{grid-template-columns:44% 52%;gap:4%}.hero h1{font-size:7vw}.hero br{display:block}.hero p{font-size:17px}.button{font-size:15px;padding:12px 15px;gap:8px}figcaption{font-size:12px;text-align:right}
 }
 </style>
 </head>
@@ -58,7 +58,7 @@ footer a{margin-right:14px}
 <p>Play your original CD-i disc images on Windows. No BIOS required.</p>
 <a class="button" href="#downloads"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg>Download for Windows</a>
 <small>Technology Preview 1 · Windows x64</small></div>
-<figure><img src="hall.png" width="1536" style="height:auto" alt="Moonlight falls across a red-carpeted staircase in a Victorian mansion."><figcaption>Concept artwork · Midnight at the manor</figcaption></figure></section>
+<figure><img src="the-7th-guest.png" width="368" height="176" style="height:auto" alt="The 7th Guest title screen with a red 7 against a moonlit mansion"><figcaption><cite>The 7th Guest</cite> · GreenBookPlayer on macOS</figcaption></figure></section>
 <div class="band"><section class="body" id="downloads"><h2>Downloads</h2><div>
 <h3>Technology Preview 1 &nbsp;·&nbsp; v0.1.0-preview.1</h3>
 <p>This unsigned Windows x64 build is free for personal, non-commercial testing. Back up your saves before trying it. Read the <a href="downloads/LICENSE.txt">preview licence</a> before use.</p>
@@ -73,10 +73,12 @@ footer a{margin-right:14px}
 </div></section>
 <section class="body" id="compatibility"><h2>Compatibility</h2><div>
 <h3>The 7th Guest</h3>
-<p>The game ran on Windows during development. Some scenes briefly fade to black between sequences. We’re still comparing the timing with original hardware. A complete playthrough and disc switching remain unverified.</p>
+<p>We tested the game during development on macOS and confirmed that it runs on Windows x64. The screen sometimes goes black between scenes. We haven’t verified a full playthrough or disc switching yet.</p>
+<h3 style="margin-top:24px">Nobelia demo</h3>
+<p>We also tried the Nobelia demo on macOS. You can <a href="https://github.com/TwBurn/Nobelia/releases/tag/v0.1-demo01">get the demo from TwBurn</a> and try it with GreenBookPlayer.</p>
 <details><summary>What to record when testing a disc</summary><p>Note the title, edition, disc number, TV mode, Windows version and last working scene. For black screens, record the transition and its duration. Remove personal file paths from any logs you share.</p></details>
 </div></section>
-<section class="body" id="about"><h2>About the player</h2><div><p>GreenBookPlayer takes its name from the Green Book, the technical specification for Compact Disc Interactive. It runs original Motorola code and implements CD-RTOS services in software. You can play supported titles without a player ROM or separate Digital Video Cartridge firmware.</p>
+<section class="body" id="about"><h2>About the player</h2><div><p>We developed GreenBookPlayer on macOS. The first downloadable preview is for Windows x64.</p><p>The player takes its name from the Green Book, the technical specification for Compact Disc Interactive. It runs original Motorola code and implements CD-RTOS services in software. You can play supported titles without a player ROM or separate Digital Video Cartridge firmware.</p>
 <p>The preview supports MPEG video and audio, mouse input and persistent saves. You supply your own disc images. No games or firmware are included.</p>
 <small>An independent project, unaffiliated with Philips.</small></div></section>
 </main><footer><span>© 2026 GreenBookPlayer Project</span><span><a href="downloads/LICENSE.txt">Licence</a><a href="downloads/THIRD-PARTY-NOTICES.txt">Third-party notices</a><a href="#top">Back to top ↑</a></span></footer>
