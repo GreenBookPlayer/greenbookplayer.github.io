@@ -1,0 +1,36 @@
+GreenBookPlayer Technology Preview License
+Copyright (c) 2026 GreenBookPlayer Project. All rights reserved.
+
+The author publishes under the pseudonym "GreenBookPlayer Project".
+The author grants you a free, non-exclusive, non-transferable licence
+to download, install, make personal backup copies of and run this preview
+for personal, non-commercial evaluation. If you do not accept these terms,
+do not use the preview.
+
+You may share the official download link and publish feedback, reviews,
+screenshots and gameplay recordings, including monetised reviews and
+recordings, to the extent that you hold the necessary third-party rights.
+You are responsible for rights to disc content and other material you use.
+
+Except as permitted by mandatory law, other uses require prior written
+permission from the author. These include redistribution or mirroring
+of the player, modification, resale, sublicensing, bundling with hardware
+or software, and commercial use outside the review permission above.
+For licensing enquiries, contact the author via the official repository.
+
+These restrictions apply only to GreenBookPlayer's proprietary components.
+Third-party software remains subject to its own terms. See the accompanying
+THIRD-PARTY-NOTICES.txt, including the SoftFloat notice.
+
+This experimental software may crash, display incorrect results or lose
+saved data. Back up your files. No support or updates are promised.
+To the fullest extent permitted by applicable law, the preview is supplied
+as is, without express or implied warranties, including merchantability,
+fitness for a particular purpose and non-infringement. To that same extent
+the author disclaims liability for losses arising from its use. Nothing
+in these terms limits liability or rights that cannot legally be excluded.
+
+SoftFloat 2b may be used only by persons and organisations accepting full
+responsibility for resulting losses, costs and other problems and effectively
+indemnifying John Hauser and the International Computer Science Institute
+as specified in the accompanying SoftFloat notice.

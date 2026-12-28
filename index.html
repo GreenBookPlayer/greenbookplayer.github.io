@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GreenBookPlayer — CD-i software player for Windows</title>
+<meta name="description" content="Play original CD-i disc images on Windows x64 without a player BIOS. Download GreenBookPlayer and get started.">
+<link rel="icon" href="logo.png">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#082f23;--green:#125a41;--line:#cdded5;--light:#f3f8f5;--muted:#49645a}
+body{margin:0;color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+header,section,footer{width:min(1120px,90%);margin:auto}
+header,nav,.brand,.button,footer,.command{display:flex;align-items:center}
+header,footer,.command{justify-content:space-between}
+header{padding:21px 0;border-bottom:2px solid var(--green)}
+a{color:var(--green);text-underline-offset:4px}
+.brand,nav a,.button{text-decoration:none;color:inherit;font-weight:650}
+.brand{font-size:clamp(23px,2.4vw,31px);letter-spacing:-.055em;font-weight:800;gap:11px}
+.brand img{width:55px}
+nav{gap:clamp(16px,3vw,40px);font-size:16px}
+nav a:hover,footer a:hover{text-decoration:underline;color:#08734a}
+.hero{display:grid;grid-template-columns: .86fr 1.14fr;gap:4%;align-items:center;padding:clamp(42px,6vw,84px) 0}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(58px,6.65vw,86px);letter-spacing:-.068em;line-height:.98;font-weight:800}
+.hero p{font-size:clamp(19px,1.8vw,23px);line-height:1.42;margin:24px 0 29px;max-width:375px;color:#243b32}
+.button{background:var(--green);color:white;display:inline-flex;gap:13px;border-radius:7px;padding:14px 23px;font-size:18px}
+.button:hover{background:#08734a}
+small,figcaption{font-size:14px;color:var(--muted);display:block;margin-top:10px}
+figure img{display:block;width:100%;border-radius:5px}
+figcaption{text-align:right;font-size:13px}
+.band{background:var(--light);border-block:1px solid var(--line)}
+.body{padding:54px 0;display:grid;grid-template-columns:30% 1fr;gap:5%}
+h2{font-size:clamp(28px,3vw,38px);line-height:1.12;letter-spacing:-.045em}
+h3{font-size:20px;letter-spacing:-.025em;margin-bottom:6px}
+.body p{max-width:67ch;color:#29483c}
+.body p+p,details{margin-top:16px}
+summary{cursor:pointer;font-weight:650;color:var(--green)}
+details p{margin-top:10px}
+.command{padding:16px;background:#082f23;color:#fff;gap:10px;border-radius:6px;margin:18px 0}
+code{font: .9em/1.6 Menlo,Consolas,monospace;overflow-wrap:anywhere}
+button{color:white;background:transparent;border:1px solid #96bdae;font:inherit;font-size:14px;padding:5px 12px;cursor:pointer;border-radius:4px}
+button:hover{background:var(--green)}
+.body+.body,footer{border-top:1px solid var(--line)}
+footer{padding:27px 0;gap:14px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+footer a{margin-right:14px}
+@media(max-width:800px){header{flex-direction:column;gap:15px}nav{width:100%;justify-content:center;flex-wrap:wrap;gap:6px 21px;font-size:15px}.hero,.body{grid-template-columns:1fr;gap:28px}.hero p{margin:18px 0 22px}.hero h1{font-size:clamp(52px,11vw,74px)}.hero br{display:none}.body{padding:36px 0;gap:18px}.command{flex-wrap:wrap}.button{font-size:17px}figcaption{text-align:left}}
+@media(min-width:640px) and (max-width:800px){
+.hero{grid-template-columns:44% 52%;gap:4%}.hero h1{font-size:7vw}.hero br{display:block}.hero p{font-size:17px}.button{font-size:15px;padding:12px 15px;gap:8px}figure img{aspect-ratio:1.12;object-fit:cover}figcaption{font-size:12px;text-align:right}
+}
+</style>
+</head>
+<body id="top">
+<header><a class="brand" href="#top"><img src="logo.png" alt="">GreenBookPlayer</a>
+<nav aria-label="Main"><a href="#downloads">Downloads</a><a href="#start">Quick start</a><a href="#compatibility">Compatibility</a><a href="#about">About</a></nav></header>
+<main>
+<section class="hero"><div><h1>Rediscover <br>CD‑i.</h1>
+<p>Play your original CD-i disc images on Windows. No BIOS required.</p>
+<a class="button" href="#downloads"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg>Download for Windows</a>
+<small>Technology Preview 1 · Windows x64</small></div>
+<figure><img src="hall.png" width="1536" style="height:auto" alt="Moonlight falls across a red-carpeted staircase in a Victorian mansion."><figcaption>Concept artwork · Midnight at the manor</figcaption></figure></section>
+<div class="band"><section class="body" id="downloads"><h2>Downloads</h2><div>
+<h3>Technology Preview 1 &nbsp;·&nbsp; v0.1.0-preview.1</h3>
+<p>This unsigned Windows x64 build is free for personal, non-commercial testing. Back up your saves before trying it. Read the <a href="downloads/LICENSE.txt">preview licence</a> before use.</p>
+<p><a class="button" download href="downloads/GreenBookPlayer-0.1.0-preview.1-windows-x64.zip">Download ZIP ↓</a></p>
+<small>Includes GreenBookPlayer.exe, SDL3.dll and documentation. <a href="downloads/SHA256SUMS">SHA-256</a></small>
+</div></section></div>
+<section class="body" id="start"><h2>Quick start</h2><div>
+<p>Extract the entire ZIP. Keep <code>SDL3.dll</code> beside <code>GreenBookPlayer.exe</code>. Open PowerShell in that folder and replace the example path with your own raw CD-i image (2352 bytes per sector).</p>
+<div class="command"><code id="cmd">.\GreenBookPlayer.exe "C:\Games\disc.bin" 50Hz --preview</code><button type="button" aria-live="polite" id="copy">Copy</button></div>
+<p><strong>Keep <code>--preview</code> in the command.</strong> It opens the player window. Use <code>60Hz</code> for a 60 Hz title. Press Escape to exit.</p>
+<details><summary>Window size and saved games</summary><p>The window starts at twice the original size. Add <code>--scale 1</code> through <code>--scale 4</code> to adjust it. By default the player keeps NV-RAM between sessions. Add <code>--volatile-nvram</code> to test without saving.</p></details>
+</div></section>
+<section class="body" id="compatibility"><h2>Compatibility</h2><div>
+<h3>The 7th Guest</h3>
+<p>The game ran on Windows during development. Some scenes briefly fade to black between sequences. We’re still comparing the timing with original hardware. A complete playthrough and disc switching remain unverified.</p>
+<details><summary>What to record when testing a disc</summary><p>Note the title, edition, disc number, TV mode, Windows version and last working scene. For black screens, record the transition and its duration. Remove personal file paths from any logs you share.</p></details>
+</div></section>
+<section class="body" id="about"><h2>About the player</h2><div><p>GreenBookPlayer takes its name from the Green Book, the technical specification for Compact Disc Interactive. It runs original Motorola code and implements CD-RTOS services in software. You can play supported titles without a player ROM or separate Digital Video Cartridge firmware.</p>
+<p>The preview supports MPEG video and audio, mouse input and persistent saves. You supply your own disc images. No games or firmware are included.</p>
+<small>An independent project, unaffiliated with Philips.</small></div></section>
+</main><footer><span>© 2026 GreenBookPlayer Project</span><span><a href="downloads/LICENSE.txt">Licence</a><a href="downloads/THIRD-PARTY-NOTICES.txt">Third-party notices</a><a href="#top">Back to top ↑</a></span></footer>
+<script>
+const copy=document.getElementById('copy'), cmd=document.getElementById('cmd');
+copy.onclick=async()=>{
+try{await navigator.clipboard.writeText(cmd.textContent);copy.textContent='Copied'}
+catch{const range=document.createRange();range.selectNodeContents(cmd);const s=getSelection();s.removeAllRanges();s.addRange(range);copy.textContent='Selected'}
+setTimeout(()=>copy.textContent='Copy',2500)
+};
+</script>
+</body></html>
