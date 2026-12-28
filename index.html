@@ -48,6 +48,9 @@ footer a{margin-right:14px}
 @media(min-width:640px) and (max-width:800px){
 .hero{grid-template-columns:44% 52%;gap:4%}.hero h1{font-size:7vw}.hero br{display:block}.hero p{font-size:17px}.button{font-size:15px;padding:12px 15px;gap:8px}figcaption{font-size:12px;text-align:right}
 }
+.keys{display:grid;grid-template-columns:auto 1fr;gap:10px 14px}
+.keys dd{margin:0;color:#29483c}
+kbd{display:inline-block;min-width:44px;text-align:center;background:var(--light);border:1px solid #aac3b7;border-bottom-width:2px;border-radius:5px;font:600 15px/1.6 monospace}
 </style>
 </head>
 <body id="top">
@@ -68,7 +71,11 @@ footer a{margin-right:14px}
 <section class="body" id="start"><h2>Quick start</h2><div>
 <p>Extract the entire ZIP. Keep <code>SDL3.dll</code> beside <code>GreenBookPlayer.exe</code>. Open PowerShell in that folder and replace the example path with your own raw CD-i image (2352 bytes per sector).</p>
 <div class="command"><code id="cmd">.\GreenBookPlayer.exe "C:\Games\disc.bin" 50Hz --preview</code><button type="button" aria-live="polite" id="copy">Copy</button></div>
-<p><strong>Keep <code>--preview</code> in the command.</strong> It opens the player window. Use <code>60Hz</code> for a 60 Hz title. Press Escape to exit.</p>
+<p><strong>Keep <code>--preview</code> in the command.</strong> It opens the player window. Use <code>60Hz</code> for a 60 Hz title.</p>
+<dl class="keys">
+<dt><kbd>Tab</kbd></dt><dd>Release the mouse to use it on your desktop. Press Tab again in the player window to regain control of the game.</dd>
+<dt><kbd>Esc</kbd></dt><dd>Close the player window.</dd>
+</dl>
 <details><summary>Window size and saved games</summary><p>The window starts at twice the original size. Add <code>--scale 1</code> through <code>--scale 4</code> to adjust it. By default the player keeps NV-RAM between sessions. Add <code>--volatile-nvram</code> to test without saving.</p></details>
 </div></section>
 <section class="body" id="compatibility"><h2>Compatibility</h2><div>
