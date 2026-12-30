@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GreenBookPlayer — CD-i software player for Windows</title>
-<meta name="description" content="Play original CD-i disc images on Windows x64 without a player BIOS. Download GreenBookPlayer and get started.">
+<meta name="description" content="GreenBookPlayer is an early preview CD-i player for Windows x64. No player BIOS required. So far only The 7th Guest is confirmed to run on Windows.">
 <link rel="icon" href="logo.png">
 <style>
 *{box-sizing:border-box}
@@ -26,6 +26,7 @@ h1{font-size:clamp(58px,6.65vw,86px);letter-spacing:-.068em;line-height:.98;font
 .hero p{font-size:clamp(19px,1.8vw,23px);line-height:1.42;margin:24px 0 29px;max-width:375px;color:#243b32}
 .button{background:var(--green);color:white;display:inline-flex;gap:13px;border-radius:7px;padding:14px 23px;font-size:18px}
 .button:hover{background:#08734a}
+.hero p.notice{font-size:15px;line-height:1.5;margin:18px 0 0;padding:10px 14px;background:var(--light);border-left:4px solid var(--green);border-radius:4px}
 small,figcaption{font-size:14px;color:var(--muted);display:block;margin-top:10px}
 figure img{display:block;width:100%;border-radius:5px}
 figcaption{text-align:right;font-size:13px}
@@ -58,9 +59,10 @@ kbd{display:inline-block;min-width:44px;text-align:center;background:var(--light
 <nav aria-label="Main"><a href="#downloads">Downloads</a><a href="#start">Quick start</a><a href="#compatibility">Compatibility</a><a href="#about">About</a></nav></header>
 <main>
 <section class="hero"><div><h1>Rediscover <br>CD‑i.</h1>
-<p>Play your original CD-i disc images on Windows. No BIOS required.</p>
+<p>An early CD-i software player for Windows. No BIOS required.</p>
 <a class="button" href="#downloads"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg>Download for Windows</a>
-<small>Technology Preview 1 · Windows x64</small></div>
+<small>Technology Preview 1 · Windows x64</small>
+<p class="notice"><strong>Early preview:</strong> on Windows, only <cite>The 7th Guest</cite> has been confirmed to run, and it has not been played through yet. Other titles may not work at all.</p></div>
 <figure><img src="the-7th-guest.png" width="368" height="176" style="height:auto" alt="The 7th Guest title screen with a red 7 against a moonlit mansion"><figcaption><cite>The 7th Guest</cite> · GreenBookPlayer on macOS</figcaption></figure></section>
 <div class="band"><section class="body" id="downloads"><h2>Downloads</h2><div>
 <h3>Technology Preview 1 &nbsp;·&nbsp; v0.1.0-preview.1</h3>
@@ -84,9 +86,11 @@ kbd{display:inline-block;min-width:44px;text-align:center;background:var(--light
 <h3 style="margin-top:24px">Nobelia demo</h3>
 <p>We also tried the Nobelia demo on macOS. You can <a href="https://github.com/TwBurn/Nobelia/releases/tag/v0.1-demo01">get the demo from TwBurn</a> and try it with GreenBookPlayer.</p>
 <details><summary>What to record when testing a disc</summary><p>Note the title, edition, disc number, TV mode, Windows version and last working scene. For black screens, record the transition and its duration. Remove personal file paths from any logs you share.</p></details>
+<p style="margin-top:16px">Found a problem, or tried another disc? <a href="https://github.com/GreenBookPlayer/GreenBookPlayer/issues">Report it on GitHub</a>. Search the existing issues first. Do not attach disc images, firmware or other copyrighted material.</p>
 </div></section>
-<section class="body" id="about"><h2>About the player</h2><div><p>We developed GreenBookPlayer on macOS. The first downloadable preview is for Windows x64.</p><p>The player takes its name from the Green Book, the technical specification for Compact Disc Interactive. It runs original Motorola code and implements CD-RTOS services in software. You can play supported titles without a player ROM or separate Digital Video Cartridge firmware.</p>
+<section class="body" id="about"><h2>About the player</h2><div><p>We developed GreenBookPlayer on macOS. The first downloadable preview is for Windows x64.</p><p>The player takes its name from the Green Book, the technical specification for Compact Disc Interactive. It runs original Motorola code and implements CD-RTOS services in software. No player ROM or separate Digital Video Cartridge firmware is needed.</p>
 <p>The preview supports MPEG video and audio, mouse input and persistent saves. You supply your own disc images. No games or firmware are included.</p>
+<p><strong>Thanks</strong> to the <a href="https://icdia.co.uk">New International CD-i Association</a> for preserving CD-i documentation and making it available.</p>
 <small>An independent project, unaffiliated with Philips.</small></div></section>
 </main><footer><span>© 2026 GreenBookPlayer Project</span><span><a href="downloads/LICENSE.txt">Licence</a><a href="downloads/THIRD-PARTY-NOTICES.txt">Third-party notices</a><a href="#top">Back to top ↑</a></span></footer>
 <script>
