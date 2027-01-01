@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GreenBookPlayer — CD-i software player for Windows</title>
-<meta name="description" content="GreenBookPlayer is an early preview CD-i player for Windows x64. No player BIOS required. So far only The 7th Guest is confirmed to run on Windows.">
+<meta name="description" content="GreenBookPlayer is an early CD-i player for Windows x64. Technology Preview 2 adds a drag-and-drop launcher. No player BIOS required.">
 <link rel="icon" href="logo.png">
 <style>
 *{box-sizing:border-box}
@@ -26,7 +26,7 @@ h1{font-size:clamp(58px,6.65vw,86px);letter-spacing:-.068em;line-height:.98;font
 .hero p{font-size:clamp(19px,1.8vw,23px);line-height:1.42;margin:24px 0 29px;max-width:375px;color:#243b32}
 .button{background:var(--green);color:white;display:inline-flex;gap:13px;border-radius:7px;padding:14px 23px;font-size:18px}
 .button:hover{background:#08734a}
-.hero p.notice{font-size:15px;line-height:1.5;margin:18px 0 0;padding:10px 14px;background:var(--light);border-left:4px solid var(--green);border-radius:4px}
+.hero p.notice,.body p.save-warning{font-size:15px;line-height:1.5;margin:18px 0 0;padding:10px 14px;background:var(--light);border-left:4px solid var(--green);border-radius:4px}
 small,figcaption{font-size:14px;color:var(--muted);display:block;margin-top:10px}
 figure img{display:block;width:100%;border-radius:5px}
 figcaption{text-align:right;font-size:13px}
@@ -61,34 +61,53 @@ kbd{display:inline-block;min-width:44px;text-align:center;background:var(--light
 <section class="hero"><div><h1>Rediscover <br>CD‑i.</h1>
 <p>An early CD-i software player for Windows. No BIOS required.</p>
 <a class="button" href="#downloads"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg>Download for Windows</a>
-<small>Technology Preview 1 · Windows x64</small>
-<p class="notice"><strong>Early preview:</strong> on Windows, only <cite>The 7th Guest</cite> has been confirmed to run, and it has not been played through yet. Other titles may not work at all.</p></div>
+<small>Technology Preview 2 · Windows x64</small>
+<p class="notice"><cite>The 7th Guest</cite> is playable in Technology Preview 2.</p></div>
 <figure><img src="the-7th-guest.png" width="368" height="176" style="height:auto" alt="The 7th Guest title screen with a red 7 against a moonlit mansion"><figcaption><cite>The 7th Guest</cite> · GreenBookPlayer on macOS</figcaption></figure></section>
 <div class="band"><section class="body" id="downloads"><h2>Downloads</h2><div>
-<h3>Technology Preview 1 &nbsp;·&nbsp; v0.1.0-preview.1</h3>
+<h3>Technology Preview 2 &nbsp;·&nbsp; v0.1.0-preview.2</h3>
+<p>This unsigned Windows x64 build is free for personal, non-commercial testing. Read the <a href="downloads/LICENSE.txt">preview licence</a> before use.</p>
+<p class="save-warning" id="nvram-compatibility"><strong>NV-RAM saves are incompatible between Preview 1 and Preview 2.</strong> Saved games cannot be transferred in either direction. Before switching versions, back up <code>%APPDATA%\GreenBookPlayer\nvram.bin</code> and move it out of that folder so the other version can start with a fresh save file.</p>
+<p><a class="button" href="https://github.com/GreenBookPlayer/GreenBookPlayer/releases/download/v0.1.0-preview.2/GreenBookPlayer-0.1.0-preview.2-windows-x64.zip">Download Preview 2 ZIP ↓</a></p>
+<small>Includes GreenBookPlayer.exe with SDL3 built in, plus documentation. <a href="downloads/SHA256SUMS">SHA-256</a></small>
+<h4>What’s new</h4>
+<ul>
+<li><cite>The 7th Guest</cite> is playable.</li>
+<li>Fixed black screens during scene transitions in <cite>The 7th Guest</cite>.</li>
+<li>Improved video layer blending and audio mixing, including when MPEG audio and game soundmaps play together.</li>
+<li>The Windows launcher opens raw disc images by drag and drop and offers 50 Hz and 60 Hz settings.</li>
+</ul>
+<h3 style="margin-top:24px">Technology Preview 1 &nbsp;·&nbsp; v0.1.0-preview.1</h3>
 <p>This unsigned Windows x64 build is free for personal, non-commercial testing. Back up your saves before trying it. Read the <a href="downloads/LICENSE.txt">preview licence</a> before use.</p>
-<p><a class="button" download href="downloads/GreenBookPlayer-0.1.0-preview.1-windows-x64.zip">Download ZIP ↓</a></p>
+<p><a class="button" href="https://github.com/GreenBookPlayer/GreenBookPlayer/releases/download/v0.1.0-preview.1/GreenBookPlayer-0.1.0-preview.1-windows-x64.zip">Download Preview 1 ZIP ↓</a></p>
 <small>Includes GreenBookPlayer.exe, SDL3.dll and documentation. <a href="downloads/SHA256SUMS">SHA-256</a></small>
 </div></section></div>
 <section class="body" id="start"><h2>Quick start</h2><div>
-<p>Extract the entire ZIP. Keep <code>SDL3.dll</code> beside <code>GreenBookPlayer.exe</code>. Open PowerShell in that folder and replace the example path with your own raw CD-i image (2352 bytes per sector).</p>
+<h3>Start with Technology Preview 2</h3>
+<ol>
+<li>Extract the entire ZIP and double-click <code>GreenBookPlayer.exe</code>.</li>
+<li>Use the default 50 Hz setting, or select 60 Hz before opening a disc that requires it.</li>
+<li>Drop your raw CD-i <code>.bin</code> image (2352 bytes per sector) onto the start window. If playback fails, check the console for details. Drop another image onto the window to try again.</li>
+</ol>
+<h3 style="margin-top:24px">Start from PowerShell</h3>
+<p>This method works with both previews. For Preview 1, keep <code>SDL3.dll</code> beside <code>GreenBookPlayer.exe</code>. Open PowerShell in the extracted folder and replace the example path with your own disc image.</p>
 <div class="command"><code id="cmd">.\GreenBookPlayer.exe "C:\Games\disc.bin" 50Hz --preview</code><button type="button" aria-live="polite" id="copy">Copy</button></div>
 <p><strong>Keep <code>--preview</code> in the command.</strong> It opens the player window. Use <code>60Hz</code> for a 60 Hz title.</p>
 <dl class="keys">
 <dt><kbd>Tab</kbd></dt><dd>Release the mouse to use it on your desktop. Press Tab again in the player window to regain control of the game.</dd>
 <dt><kbd>Esc</kbd></dt><dd>Close the player window.</dd>
 </dl>
-<details><summary>Window size and saved games</summary><p>The window starts at twice the original size. Add <code>--scale 1</code> through <code>--scale 4</code> to adjust it. By default the player keeps NV-RAM between sessions. Add <code>--volatile-nvram</code> to test without saving.</p></details>
+<details><summary>Window size and saved games</summary><p>The window starts at twice the original size. Add <code>--scale 1</code> through <code>--scale 4</code> to adjust it. By default the player keeps NV-RAM between sessions. <a href="#nvram-compatibility">Preview 1 and Preview 2 require separate NV-RAM files.</a> Add <code>--volatile-nvram</code> to test without saving.</p></details>
 </div></section>
 <section class="body" id="compatibility"><h2>Compatibility</h2><div>
 <h3>The 7th Guest</h3>
-<p>We tested the game during development on macOS and confirmed that it runs on Windows x64. The screen sometimes goes black between scenes. We haven’t verified a full playthrough or disc switching yet.</p>
+<p>The game is playable in Technology Preview 2. A full playthrough and disc switching remain unverified.</p>
 <h3 style="margin-top:24px">Nobelia demo</h3>
 <p>We also tried the Nobelia demo on macOS. You can <a href="https://github.com/TwBurn/Nobelia/releases/tag/v0.1-demo01">get the demo from TwBurn</a> and try it with GreenBookPlayer.</p>
 <details><summary>What to record when testing a disc</summary><p>Note the title, edition, disc number, TV mode, Windows version and last working scene. For black screens, record the transition and its duration. Remove personal file paths from any logs you share.</p></details>
 <p style="margin-top:16px">Found a problem, or tried another disc? <a href="https://github.com/GreenBookPlayer/GreenBookPlayer/issues">Report it on GitHub</a>. Search the existing issues first. Do not attach disc images, firmware or other copyrighted material.</p>
 </div></section>
-<section class="body" id="about"><h2>About the player</h2><div><p>We developed GreenBookPlayer on macOS. The first downloadable preview is for Windows x64.</p><p>The player takes its name from the Green Book, the technical specification for Compact Disc Interactive. It runs original Motorola code and implements CD-RTOS services in software. No player ROM or separate Digital Video Cartridge firmware is needed.</p>
+<section class="body" id="about"><h2>About the player</h2><div><p>We developed GreenBookPlayer on macOS. The downloadable previews target Windows x64.</p><p>The player takes its name from the Green Book, the technical specification for Compact Disc Interactive. It runs original Motorola code and implements CD-RTOS services in software. No player ROM or separate Digital Video Cartridge firmware is needed.</p>
 <p>The preview supports MPEG video and audio, mouse input and persistent saves. You supply your own disc images. No games or firmware are included.</p>
 <p><strong>Thanks</strong> to the <a href="https://icdia.co.uk">New International CD-i Association</a> for preserving CD-i documentation and making it available.</p>
 <small>An independent project, unaffiliated with Philips.</small></div></section>
